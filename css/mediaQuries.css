@@ -1,0 +1,714 @@
+@media screen and (max-width: 1400px) {
+  /*--------------- 
+  common-section
+  -------------- */
+  .col-4 {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .col-3 {
+    width: 50%;
+    padding: 0 15px;
+  }
+  /*-------------- 
+  banner-section 
+  ---------------*/
+  .banner-cntn > span {
+    font-size: 24px;
+  }
+
+  .banner-cntn > h1 {
+    font-size: 48px;
+  }
+  .banner-cntn > p {
+    font-size: 20px;
+  }
+
+
+
+  /*-------------------
+ testimonial-section
+ ------------------- */
+  .test-wrp > .row > .col-4 > .test-card {
+    margin: 20px auto 0;
+  }
+
+  /*------------
+   blog-section 
+   -------------*/
+  .blog-wrp > .row > .col-4 > .blog-card {
+    margin: 0 auto 20px;
+  }
+
+  /*------------- 
+   footer-section 
+   ---------------*/
+
+  .footer-wrp > .row > .col-3 {
+    margin: 0 auto 20px;
+  }
+}
+
+/********************* 
+mediaQuries at 1200px 
+***********************/
+
+@media screen and (max-width: 1200px) {
+  /*--------------- 
+  common-section
+  ------------------ */
+  .col-50 {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .col-5{
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .col-7{
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .col-40 {
+    width: 50%;
+    width: 0 15px;
+  }
+
+  .col-17 {
+    width: 20%;
+    padding: 0 15px;
+  }
+
+  /*---------------
+   header-section
+   --------------- */
+  .navbar-collapse > ul {
+    gap: 40px;
+  }
+
+  /*-----------------
+   banner-section 
+   -----------------*/
+
+  .banner-wrp > .row {
+    flex-direction: column-reverse;
+  }
+  .banner-wrp > .row > .col-50 > .banner-img {
+    margin: 0 auto;
+  }
+ 
+    .banner-img{
+        margin: 0 auto;
+    }
+
+
+
+  /*------------- 
+  brand-section 
+  ---------------*/
+
+  .brand-wrp > .row > .col-17 {
+    margin: 0 auto;
+  }
+
+  .about-wrp > .row > .col-50 > .about-big-img {
+    margin: 0 auto;
+  }
+
+  .about-img{
+    margin: 0 auto;
+  }
+
+  /*--------------- 
+  service-section
+  ----------------- */
+  .service-wrp > .row > .col-40 > .card {
+    margin: 0 auto 20px;
+  }
+
+
+
+  /*--------------------- 
+  read-about-us-section
+  ---------------------- */
+
+  .read-wrp > .row {
+    flex-direction: column-reverse;
+  }
+
+  .read-more-img {
+    margin: 0 auto;
+  }
+  .read-cntn {
+    padding-top: 60px;
+  }
+  .read-cntn > h2 {
+    text-align: center;
+  }
+
+  /*------------
+   blog-section 
+   -------------*/
+  .blog-wrp > .row > .col-4 > .blog-card {
+    margin: 0 auto 20px;
+  }
+}
+
+/* ********************
+mediaQuries at 1024px 
+**********************/
+
+@media screen and (max-width: 1024px) {
+  /*--------------
+  common-section  
+  ---------------*/
+
+  .col-17 {
+    width: 30%;
+    padding: 0 15px;
+  }
+  .col-30 {
+    width: 50%;
+    padding: 0 15px;
+  }
+  /*------------ 
+  banner-section 
+  ---------------*/
+
+     .banner-small-img{
+        max-width: 220px;
+
+    }
+    .banner-big-img{
+        max-width: 500px;
+    }
+
+    .banner-img{
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+  /*-------------- 
+  service-section 
+  ---------------*/
+
+  .service-btn {
+    max-width: 350px;
+    max-height: 55px;
+    padding: 14px 35px;
+  }
+
+  .service-btn > a {
+    font-size: 16px;
+  }
+
+  /*-------------------- 
+  read-about-us-section 
+  ---------------------*/
+  .read-cntn {
+    padding-top: 80px;
+  }
+  .read-wrp > .row > .col-50 > .img-btn > a > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .read-wrp > .row > .col-50 > .img-btn > a {
+    max-width: 450.76px;
+  }
+
+  .read-cntn > p {
+    margin-bottom: 20px;
+  }
+
+  /*-------------
+   read-section 
+   --------------*/
+
+  .read-facilities {
+    max-width: 1500px;
+    max-height: 605px;
+    padding: 40px 35px;
+    background: var(--primary-color);
+    text-align: center;
+  }
+
+  /*------------ 
+  team-section 
+  -------------*/
+  .team-btn {
+    max-width: 374px;
+    max-height: 65px;
+    padding: 18px 35px;
+    margin: 50px auto 0;
+  }
+
+  .team-btn > .team-logo > a {
+    font-size: 16px;
+  }
+
+  .team-btn > .team-icon > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .team-btn > .team-icon {
+    max-width: 28px;
+    margin-top: 5px;
+  }
+
+  .primary-btn {
+    padding: 10px 8px;
+    font-size: 14px;
+  }
+}
+
+/*********************
+ mediaQuries at 992px 
+ *********************/
+
+@media screen and (max-width: 992px) {
+  /*--------------- 
+  common-section
+  ----------------*/
+  .col-17 {
+    width: 50%;
+    padding: 0 15px;
+  }
+
+  .col-40 {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  /*------------- 
+  banner-section 
+  --------------*/
+
+  .banner-cntn > h1 {
+    font-size: 40px;
+  }
+
+
+
+
+  /*-------------- 
+  navbar-toggler
+  ------------- */
+
+  .navbar-toggler {
+    display: block;
+    margin-left: auto;
+  }
+
+  /*--------------
+   Header-section 
+   ---------------*/
+
+  .navbar-collapse {
+    display: none;
+  }
+  header {
+    position: relative;
+  }
+
+  .navbar-collapse {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    backdrop-filter: blur(40px);
+  }
+
+  .navbar-collapse > ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-link {
+    color: #7cc343;
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .nav-link-landingpage {
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .primary-btn {
+    margin-top: 20px;
+  }
+}
+
+/*********************
+ mediaQuries at 768px 
+ *********************/
+
+@media screen and (max-width: 768px) {
+  /*-------------- 
+  common-section 
+  ---------------*/
+
+  .col-40 {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .col-30 {
+    width: 50%;
+    padding: 0 15px;
+  }
+
+  .col-3 {
+    width: 100%;
+    padding: 0 15px;
+  }
+  /*---------------
+   header-section 
+   ---------------*/
+
+  .navbar-brand > a {
+    max-width: 150px;
+  }
+
+  .navbar-brand > a > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+  /*--------------
+   banner-section 
+   --------------*/
+
+  .banner-cntn > p {
+    font-size: 18px;
+  }
+
+      .banner-small-img{
+        max-width: 180px;
+
+    }
+      .banner-big-img{
+        max-width: 350px;
+    }
+
+    .banner-img{
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+  /*--------------- 
+  about-section 
+  ---------------*/
+  .about-cntn > h2 {
+    font-size: 30px;
+  }
+  .about-cntn > span {
+    font-size: 16px;
+  }
+  .about-cntn {
+    margin-bottom: 50px;
+  }
+  .about-text > p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  /*-------------- 
+  service-section 
+  ----------------*/
+
+  .service-cntn > h2 {
+    font-size: 30px;
+  }
+  .service-cntn > span {
+    font-size: 16px;
+  }
+
+  .service-cntn {
+    margin-bottom: 50px;
+  }
+  .card > p {
+    font-size: 14px;
+  }
+
+  /*------------------- 
+  read-about-us-section 
+  ---------------------*/
+
+  .read-cntn > h2 {
+    font-size: 30px;
+  }
+  .read-cntn > span {
+    font-size: 16px;
+  }
+
+  /*-------------
+   team-section 
+   ----------------*/
+  .team-cntn > h2 {
+    font-size: 30px;
+  }
+  .team-cntn > span {
+    font-size: 16px;
+  }
+
+  .team-cntn {
+    padding-bottom: 50px;
+  }
+
+  .team-card {
+    margin: 0 auto 20px;
+  }
+  /*------------------ 
+  testimonial-section 
+  -------------------*/
+
+  .test-wrp > .test-cntn > h2 {
+    font-size: 30px;
+  }
+  .test-wrp > .test-cntn > span {
+    font-size: 16px;
+  }
+
+  /*---------------
+   blog-section 
+   -------------*/
+
+  .blog-cntn > h2 {
+    font-size: 30px;
+  }
+
+  .blog-cntn > span {
+    font-size: 16px;
+  }
+
+  /*----------- 
+  read-section 
+  ------------*/
+
+  .read-facilities {
+    max-height: 610px;
+  }
+
+  /*------------- 
+   footer-section 
+   ---------------*/
+
+  .footer-wrp > .row > .col-3 {
+    margin: 0 auto 30px;
+  }
+  .email-sub {
+    margin-bottom: 30px;
+  }
+}
+
+/********************* 
+mediaQuries at 576px 
+*********************/
+
+@media screen and (max-width: 576px) {
+  /*------------- 
+  common-section 
+  ---------------*/
+  .col-17 {
+    width: 100%;
+    padding: 0 15px;
+  }
+  .col-30 {
+    width: 100%;
+  }
+
+  /*---------------
+   banner-section 
+   ---------------*/
+
+  .banner-cntn > h1 {
+    font-size: 32px;
+  }
+
+    .banner-small-img{
+        max-width: 140px;
+    }
+
+    .banner-big-img{
+        max-width: 250px;
+    }
+
+    .banner-img{
+       max-width: 250px;
+       margin: 0 auto; 
+    }
+  /*------------- 
+  about-section 
+  --------------*/
+
+  .about-text > .about-btn {
+    max-width: 200px;
+    max-height: 47px;
+    padding: 14px 28px;
+  }
+
+  .about-small-img{
+    max-width: 120px;
+  border-top: 5px solid white;
+  border-left: 5px solid white;
+  border-bottom: 5px solid white;
+  border-top-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  }
+  /*-------------- 
+  service-section 
+  ----------------*/
+
+  .service-cntn > h2 {
+    font-size: 24px;
+  }
+  .service-btn {
+    max-width: 300px;
+    max-height: 45px;
+    padding: 14px 30px;
+  }
+  /*------------------
+ read-about-us-section 
+ --------------------*/
+
+  .read-about-us-section {
+    padding-top: 50px;
+  }
+  .read-cntn > h2 {
+    font-size: 24px;
+  }
+  .read-cntn > p {
+    font-size: 14px;
+  }
+
+  /*----------------
+   read-section 
+   --------------*/
+  .read-section {
+    padding-top: 50.22px;
+  }
+
+  .read-facilities {
+    max-height: 1220px;
+    max-width: 500px;
+  }
+  /*--------------- 
+  team-section 
+  -------------*/
+  .team-swection {
+    padding-top: 50px;
+  }
+
+  .team-cntn > h2 {
+    font-size: 24px;
+  }
+
+  .team-cntn > span {
+    font-size: 16px;
+  }
+
+  /*----------------- 
+  testimonial-section 
+  -------------------*/
+
+  .testimonial-section {
+    padding-top: 50px;
+  }
+
+  .test-wrp > .test-cntn {
+    margin-bottom: 40px;
+  }
+  .test-wrp > .test-cntn > h2 {
+    font-size: 24px;
+  }
+  .test-wrp > .test-cntn > span {
+    font-size: 16px;
+  }
+  .card-sm {
+    max-width: 700px;
+    max-height: 500px;
+  }
+
+  .card-big {
+    max-width: 700px;
+    max-height: 700px;
+  }
+  .card-top {
+    flex-direction: column;
+  }
+
+  /*------------- 
+  blog-section 
+  ---------------*/
+  .blog-section {
+    padding-top: 50px;
+  }
+
+  .blog-wrp > .blog-cntn {
+    margin-bottom: 40px;
+  }
+
+  .blog-cntn > span {
+    font-size: 16px;
+  }
+
+  .blog-cntn > h2 {
+    font-size: 24px;
+  }
+}
+
+/********************** 
+mediaQuries at 475px 
+***********************/
+
+@media screen and (max-width: 475px) {
+  /* banner-section */
+
+      .banner-small-img{
+        max-width: 100px;
+    }
+
+    .banner-big-img{
+        max-width: 200px;
+    }
+
+    .banner-img{
+       max-width: 200px;
+       margin: 0 auto; 
+    }
+
+
+
+  .banner-cntn > span {
+    font-size: 16px;
+  }
+  /*----------------- 
+  service-section 
+  -----------------*/
+
+  .card {
+    padding: 15px;
+  }
+
+  /*------------- 
+  footer-section 
+  --------------*/
+
+  .email-sub {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #email {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+}
